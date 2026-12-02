@@ -19,7 +19,9 @@ BSI is an analytical framework, not a universal ranking system, benchmark leader
 
 ## Public repository scope
 
-This repository serves as a public introduction to BSI. It is not the repository for the framework's protected implementation or operational materials.
+This repository serves as the public introduction and discovery point for BSI. It is not the repository for the framework's protected implementation or operational materials.
+
+For a public-facing reference copy of the README maintained in the private operational repository, see [Operational Repository README](OPERATIONAL_REPOSITORY_README.md). This published copy does not make the private repository or its protected files public.
 
 Protected materials—including the full operational prompt, specifications, criteria, weights, scoring and calculation rules, execution architecture, internal procedures, and implementation details—are not included here and are not licensed for reproduction or implementation through this repository.
 
@@ -44,6 +46,16 @@ Author and rights holder: **Mohammadali Behmanesh (محمدعلی بهمنش)**
 
 For licensing, permissions, or authorized collaboration, please use the contact information or links published in the author's profile.
 
-## Keywords
+## Search keywords
 
-Behmanesh Structural Index; BSI; Behmanesh Index; شاخص بهمنش; محمدعلی بهمنش; تحلیل ساختاری; شاخص ساختاری بهمنش; structural analysis; intellectual content analysis.
+**Primary name:** Behmanesh Structural Index (BSI)
+
+**English keywords:** Behmanesh Structural Index; Behmanesh Index; BSI framework; structural analysis; structural evaluation; intellectual content analysis; thought structure analysis; reasoning analysis; argument analysis; evidence-based analysis; epistemic integrity; epistemic analysis; longitudinal analysis; interdisciplinary analysis; analytical framework; knowledge structure; claim-evidence-inference; Mechanistic Realism; Graph of Thoughts; Temporal Triangulation.
+
+**Persian keywords:** شاخص بهمنش؛ محمدعلی بهمنش؛ شاخص ساختاری بهمنش؛ تحلیل ساختاری؛ تحلیل محتوای فکری؛ ساختار فکری؛ تحلیل استدلال؛ انسجام فکری؛ تحلیل طولی؛ یکپارچگی معرفتی.
+
+**Name variants:** Mohammadali Behmanesh; Mohammad Ali Behmanesh; محمدعلی بهمنش; محمد علی بهمنش.
+
+**Suggested GitHub topics:** `behmanesh`, `behmanesh-structural-index`, `bsi`, `structural-analysis`, `structural-evaluation`, `intellectual-analysis`, `intellectual-content-analysis`, `reasoning-analysis`, `argument-analysis`, `evidence-analysis`, `epistemic-integrity`, `epistemic-analysis`, `longitudinal-analysis`, `interdisciplinary-analysis`, `analytical-framework`, `knowledge-structure`, `thought-structure`, `critical-thinking`, `claim-evidence-inference`, `mechanistic-reasoning`.
+
+GitHub repository topics are metadata tags and must be added separately in the repository's **About → Edit repository metadata → Topics** settings.
