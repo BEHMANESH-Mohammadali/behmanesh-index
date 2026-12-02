@@ -1,6 +1,6 @@
 # Operational Repository README — Public Reference Copy
 
-> This is a public reference copy of the README maintained in the private BSI operational repository. It makes the public-facing description and access-policy summary readable without making the operational repository or its protected files public. The operational repository remains private.
+> This is a public-facing reference copy of descriptive material from the private BSI operational repository. It is published to explain BSI at a general level; it does not publish the operational repository, grant access to it, or disclose its protected implementation. The operational repository remains private.
 
 ---
 
@@ -24,16 +24,18 @@ Accordingly, BSI looks beyond the correctness of an isolated conclusion, the per
 
 ## What Does BSI Analyze?
 
-BSI examines the intellectual and analytical structure of content across several dimensions, including:
+BSI examines the intellectual and analytical structure of content across several areas, including:
 
 - **Depth of reasoning:** The development of arguments, causal and mechanistic relationships, conditional dependencies, and explanatory quality.
 - **Structural coherence:** The logical and conceptual relationships among the elements of a work and the consistency of its overall structure.
-- **Longitudinal coherence:** The continuity, development, revision, and evolution of intellectual structures over time, where sufficient evidence is available.
+- **Longitudinal development:** The continuity, development, revision, and evolution of intellectual structures over time, where sufficient evidence is available.
 - **Ethical and epistemic integrity:** Intellectual honesty, transparency about limitations, engagement with counterevidence, and epistemic responsibility.
-- **Intellectual value added:** The identification of knowledge gaps and the capacity to generate insight, combine concepts, and develop new explanations.
-- **Strategic depth:** The quality of insight, structural understanding of problems, and ability to identify meaningful relationships, consequences, and priorities.
+- **Intellectual contribution:** The identification of knowledge gaps and the capacity to generate insight, combine concepts, and develop new explanations.
+- **Strategic understanding:** The quality of insight, structural understanding of problems, and ability to identify meaningful relationships, consequences, and priorities.
 - **Interdisciplinary integration:** The quality of connections and synthesis among different fields of knowledge, concepts, and perspectives in support of coherent analysis.
-- **Resistance to performative drift:** The ability to maintain analytical and epistemic orientation without shifting toward attention-seeking, appeasement, or merely rhetorical impact.
+- **Analytical independence:** The ability to maintain analytical and epistemic orientation without shifting toward attention-seeking, appeasement, or merely rhetorical impact.
+
+These are descriptive areas intended to explain the framework's general scope. They are not a publication of BSI's formal operational criteria, scoring rubric, weights, thresholds, or calculation rules.
 
 ## Scope of Application
 
@@ -65,19 +67,9 @@ This perspective makes it possible to examine content beyond its descriptive and
 
 ## Structural Evaluation
 
-BSI evaluates the structural quality of content across seven complementary dimensions:
+At a general descriptive level, BSI considers the relationships among reasoning depth, coherence, epistemic responsibility, intellectual contribution, strategic understanding, interdisciplinary integration, and analytical independence.
 
-| Dimension | Focus of evaluation |
-|---|---|
-| Conditional and Mechanistic Depth | Explanatory quality, conditional relationships, mechanisms, and depth of reasoning. |
-| Longitudinal Coherence | Continuity, development, and structural coherence across time and context. |
-| Ethical and Epistemic Integrity | Intellectual honesty, epistemic responsibility, and engagement with limitations and counterevidence. |
-| Intellectual Value Added | The capacity to identify knowledge gaps, produce meaningful synthesis, and generate insight. |
-| Strategic Depth | The quality of structural understanding, insight, and analysis of consequences. |
-| Interdisciplinary Breadth | Meaningful and coherent integration across fields of knowledge. |
-| Resistance to Performative Drift | Maintaining analytical orientation in the face of performative behavior and audience-driven optimization. |
-
-These dimensions are considered together in the overall assessment. No single dimension, on its own, represents the complete structural quality of intellectual work.
+This description is not the formal operational rubric. It does not disclose criterion definitions, internal scoring rules, weights, thresholds, formulas, or calculation mechanics. Those protected details are not part of this public reference.
 
 ## Analytical Value
 
@@ -135,16 +127,12 @@ Benchmarking and empirical evaluation projects related to BSI are developed and 
 - GitHub: [BEHMANESH-Mohammadali](https://github.com/BEHMANESH-Mohammadali)
 - X: [@behmanesham](https://x.com/behmanesham)
 
-## License and access restrictions
+## Public reference and access boundaries
 
-This is a private operational repository. Its protected BSI materials are governed by the **BSI Restricted License — Private Repository Access, Authorized AI Processing, and Non-Disclosure**.
+This file is a public descriptive reference. It is not the private operational repository's license, does not reproduce that license, and does not grant permission to access or process private operational materials.
 
-Repository access is limited to the Rights Holder, persons directly authorized by the Rights Holder, and specific technical integrations, gateways, or service accounts expressly approved by the Rights Holder. An AI Processor may receive and process only the materials made available through that authorized channel. The license permits AI systems to read and execute protected materials only as strictly necessary to perform an Authorized Assessment.
+The **LICENSE** and **AI Usage Restrictions** published in this public repository apply to the materials made available in this public repository. They do not replace or expand the separate access and licensing terms governing the private operational repository. Those separate terms are provided through the private repository to persons and technical channels expressly authorized by the Rights Holder.
 
-The permission is limited to processing. It does not grant independent copying, retention, redistribution, commercial exploitation, or secondary-use rights. Temporary technical copies are permitted only to the extent strictly necessary for authorized processing.
+Nothing in this public reference grants independent access, copying, retention, redistribution, implementation, or secondary-use rights in relation to protected operational materials. Any permitted AI processing of private materials must be based on the separate authorization applicable to that private repository and its approved access channel.
 
-Overall assessment results, outcome-level scores, findings, evidence-based observations, uncertainty, and limitations may be communicated. Internal criterion-level scores, non-public operational definitions, weights, formulas, thresholds, calculation mechanics, prompts, source code, execution procedures, and protected architecture must not be disclosed or materially reconstructed, except where separate written authorization or mandatory applicable law provides otherwise.
-
-The commercial nature of the material being assessed does not by itself constitute commercial exploitation of BSI. Commercial deployment or exploitation of BSI requires separate written authorization.
-
-See [LICENSE](LICENSE) and [AI Usage Restrictions](AI_USAGE_RESTRICTIONS.md). All rights reserved.
+All rights reserved, subject to express authorization and mandatory applicable law.
