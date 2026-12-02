@@ -19,15 +19,19 @@ BSI is an analytical framework, not a universal ranking system, benchmark leader
 
 ## Public repository scope
 
-This repository serves as a public introduction to BSI. It is not the repository for the framework's protected implementation or operational materials.
+This repository serves as the public introduction and discovery point for BSI. It is not the repository for the framework's protected implementation or operational materials.
 
-Protected materials—including the full operational prompt, specifications, criteria, weights, scoring and calculation rules, execution architecture, internal procedures, and implementation details—are not included here and are not licensed for reproduction or implementation through this repository.
+For a public-facing descriptive reference copy of the README maintained in the private operational repository, see [Operational Repository README](OPERATIONAL_REPOSITORY_README.md). This copy explains BSI at a general level; it does not publish the private repository, disclose its formal operational rubric or protected implementation, or grant access to private materials.
+
+Non-public operational specifications—including formal criterion definitions, weights, scoring and calculation rules, execution architecture, internal procedures, and implementation details—are not included here and are not licensed for reproduction or implementation through this repository.
 
 ## Intellectual property and use restrictions
 
 BSI and its protected components are proprietary. All rights are reserved except where expressly authorized in writing by the rights holder or required by applicable law.
 
 Public access to this repository or to other BSI-related material does not constitute authorization to extract, reconstruct, emulate, reproduce, disclose, redistribute, implement, or create derivative works from protected components, whether directly or indirectly.
+
+These public-repository notices apply to material published in this repository. They do not reproduce, replace, or expand the separate access and licensing terms governing the private operational repository. Access to and AI processing of private operational materials require the separate authorization applicable to that repository and its expressly approved access channels.
 
 These restrictions expressly address AI systems, language models, agents, automated processing, and related activities, including disclosure through paraphrase, summaries, partial extraction, or inferred reconstruction. See [AI Usage Restrictions](AI_USAGE_RESTRICTIONS.md) and [LICENSE](LICENSE).
 
@@ -44,6 +48,18 @@ Author and rights holder: **Mohammadali Behmanesh (محمدعلی بهمنش)**
 
 For licensing, permissions, or authorized collaboration, please use the contact information or links published in the author's profile.
 
-## Keywords
+## Search keywords
 
-Behmanesh Structural Index; BSI; Behmanesh Index; شاخص بهمنش; محمدعلی بهمنش; تحلیل ساختاری; شاخص ساختاری بهمنش; structural analysis; intellectual content analysis.
+**Primary name:** Behmanesh Structural Index (BSI)
+
+**English keywords:** Behmanesh Structural Index; Behmanesh Index; BSI framework; structural analysis; structural evaluation; intellectual content analysis; thought structure analysis; reasoning analysis; argument analysis; evidence-based analysis; epistemic integrity; epistemic analysis; longitudinal analysis; interdisciplinary analysis; analytical framework; knowledge structure; claim-evidence-inference; Mechanistic Realism; Graph of Thoughts; Temporal Triangulation.
+
+**Persian keywords:** شاخص بهمنش؛ محمدعلی بهمنش؛ شاخص ساختاری بهمنش؛ تحلیل ساختاری؛ تحلیل محتوای فکری؛ ساختار فکری؛ تحلیل استدلال؛ انسجام فکری؛ تحلیل طولی؛ یکپارچگی معرفتی.
+
+**Name variants:** Mohammadali Behmanesh; Mohammad Ali Behmanesh; محمدعلی بهمنش; محمد علی بهمنش.
+
+**Suggested GitHub topics (20-topic limit):** `behmanesh`, `behmanesh-structural-index`, `bsi`, `structural-analysis`, `structural-evaluation`, `intellectual-content-analysis`, `thought-structure`, `reasoning-analysis`, `argument-analysis`, `evidence-analysis`, `epistemic-integrity`, `longitudinal-analysis`, `interdisciplinary-analysis`, `analytical-framework`, `knowledge-structure`, `claim-evidence-inference`, `mechanistic-reasoning`, `shakhes-behmanes`, `mohammadali-behmanes`, `tahlil-sakhtari`.
+
+The final three topic labels are Latin-character transliterations of Persian search terms (شاخص بهمنش، محمدعلی بهمنش، and تحلیل ساختاری). GitHub Topics require lowercase letters, numbers, and hyphens; Persian-script topic names cannot be used. The Persian terms remain present above as README search keywords.
+
+GitHub repository topics are metadata tags and must be added separately in the repository's **About → Edit repository metadata → Topics** settings.
