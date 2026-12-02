@@ -56,6 +56,8 @@ For licensing, permissions, or authorized collaboration, please use the contact 
 
 **Name variants:** Mohammadali Behmanesh; Mohammad Ali Behmanesh; محمدعلی بهمنش; محمد علی بهمنش.
 
-**Suggested GitHub topics:** `behmanesh`, `behmanesh-structural-index`, `bsi`, `structural-analysis`, `structural-evaluation`, `intellectual-analysis`, `intellectual-content-analysis`, `reasoning-analysis`, `argument-analysis`, `evidence-analysis`, `epistemic-integrity`, `epistemic-analysis`, `longitudinal-analysis`, `interdisciplinary-analysis`, `analytical-framework`, `knowledge-structure`, `thought-structure`, `critical-thinking`, `claim-evidence-inference`, `mechanistic-reasoning`.
+**Suggested GitHub topics (20-topic limit):** `behmanesh`, `behmanesh-structural-index`, `bsi`, `structural-analysis`, `structural-evaluation`, `intellectual-content-analysis`, `thought-structure`, `reasoning-analysis`, `argument-analysis`, `evidence-analysis`, `epistemic-integrity`, `longitudinal-analysis`, `interdisciplinary-analysis`, `analytical-framework`, `knowledge-structure`, `claim-evidence-inference`, `mechanistic-reasoning`, `shakhes-behmanes`, `mohammadali-behmanes`, `tahlil-sakhtari`.
+
+The final four topic labels are Latin-character transliterations of Persian search terms (شاخص بهمنش، محمدعلی بهمنش، and تحلیل ساختاری). GitHub Topics require lowercase letters, numbers, and hyphens; Persian-script topic names cannot be used. The Persian terms remain present above as README search keywords.
 
 GitHub repository topics are metadata tags and must be added separately in the repository's **About → Edit repository metadata → Topics** settings.
