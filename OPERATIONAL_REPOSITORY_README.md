@@ -24,18 +24,9 @@ Accordingly, BSI looks beyond the correctness of an isolated conclusion, the per
 
 ## What Does BSI Analyze?
 
-BSI examines the intellectual and analytical structure of content across several areas, including:
+At a general level, BSI examines how intellectual content is constructed and supported. This includes the organization of ideas and arguments, the relationship between claims and evidence, explanatory depth, the treatment of uncertainty and limitations, and the coherence of the overall analysis.
 
-- **Depth of reasoning:** The development of arguments, causal and mechanistic relationships, conditional dependencies, and explanatory quality.
-- **Structural coherence:** The logical and conceptual relationships among the elements of a work and the consistency of its overall structure.
-- **Longitudinal development:** The continuity, development, revision, and evolution of intellectual structures over time, where sufficient evidence is available.
-- **Ethical and epistemic integrity:** Intellectual honesty, transparency about limitations, engagement with counterevidence, and epistemic responsibility.
-- **Intellectual contribution:** The identification of knowledge gaps and the capacity to generate insight, combine concepts, and develop new explanations.
-- **Strategic understanding:** The quality of insight, structural understanding of problems, and ability to identify meaningful relationships, consequences, and priorities.
-- **Interdisciplinary integration:** The quality of connections and synthesis among different fields of knowledge, concepts, and perspectives in support of coherent analysis.
-- **Analytical independence:** The ability to maintain analytical and epistemic orientation without shifting toward attention-seeking, appeasement, or merely rhetorical impact.
-
-These are descriptive areas intended to explain the framework's general scope. They are not a publication of BSI's formal operational criteria, scoring rubric, weights, thresholds, or calculation rules.
+These descriptions communicate the framework's broad subject matter only. They are not a list or paraphrase of its formal evaluation criteria, operational definitions, or internal assessment procedures.
 
 ## Scope of Application
 
@@ -67,9 +58,9 @@ This perspective makes it possible to examine content beyond its descriptive and
 
 ## Structural Evaluation
 
-At a general descriptive level, BSI considers the relationships among reasoning depth, coherence, epistemic responsibility, intellectual contribution, strategic understanding, interdisciplinary integration, and analytical independence.
+BSI evaluates intellectual content through a structured analytical process. The formal evaluation rubric and its operational details are not reproduced in this public reference.
 
-This description is not the formal operational rubric. It does not disclose criterion definitions, internal scoring rules, weights, thresholds, formulas, or calculation mechanics. Those protected details are not part of this public reference.
+This public description does not disclose or define the formal criteria, criterion-level interpretations, weights, scoring rules, thresholds, formulas, or calculation mechanics.
 
 ## Analytical Value
 
